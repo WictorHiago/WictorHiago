@@ -95,7 +95,7 @@ mas de tudo um pouco, acho que trocar ideias e compartilhar experiências é alg
 
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&hide=contribs,prs)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=WictorHiago&hide=contribs,prs)
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=WictorHiago&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
