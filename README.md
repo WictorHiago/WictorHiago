@@ -1,121 +1,89 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:339933,50:ED8B00,100:3178C6&height=120&section=header" alt="header" />
+# Wictor Hiago
+### Desenvolvedor Full Stack & Backend | Cloud & DevOps
 
-# 😎Olá! eu sou **Wictor Hiago**
-
-### Engenheiro de Software Full Stack
-
-*Node.js · Java 17 · TypeScript · APIs & Microsserviços*
-
-📍 São Paulo - Brasil 🇧🇷
-
-<br>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=WictorHiago&label=Visitas%20ao%20perfil&color=0e75b6&style=for-the-badge)](https://github.com/WictorHiago)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dev-wictor-hiago/)
-[![E-mail](https://img.shields.io/badge/wictor.backup%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wictor.backup@gmail.com)
+[![Gmail](https://img.shields.io/badge/wictor.backup%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wictor.backup@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=WictorHiago&label=Views&color=2563EB&style=for-the-badge)](https://github.com/WictorHiago)
 
 </div>
 
 ---
 
-## 🚀 Stack Principal
+### 👨‍💻 Sobre mim
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/Java%2017-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 17" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-</p>
+Desenvolvedor **Full Stack & Backend** com **4 anos de experiência** na construção de APIs escaláveis, microsserviços, arquiteturas orientadas a eventos e aplicações web modernas. Atualmente focado em **Cloud (AWS/GCP)**, **DevOps** e **Infraestrutura como Código**.
 
----
-
-## 🧩 Sobre mim
-
-Engenheiro de Software **Full Stack** com mais de **4 anos de experiência** no desenvolvimento de aplicações web modernas, escaláveis e orientadas a produto — do frontend ao backend, infraestrutura e integração com **IA Generativa**. Sou um curioso nato, sempre procurando aprender não só tecnologias 
-mas de tudo um pouco, acho que trocar ideias e compartilhar experiências é algo super importante  tanto profissional quanto pessoal.
-
-- 🔭 Atualmente atuando como **Desenvolvedor Full Stack** na INNYX Educação
-- 🌱 Sempre explorando **microsserviços**, **cloud (AWS/GCP)** e **LLMs**
-- 💬 Pergunte-me sobre **Node.js**, **Java 17**, **Spring Boot**, **TypeScript** e **APIs REST**
-- 📫 Contato: **wictor.backup@gmail.com**
-- 💻Bacharelando em **Ciência da Computação**
+- 🎓 Cursando **Ciência da Computação** (5º período)
+- ⚙️ Dominio em **Node.js, TypeScript, NestJS, Go e PostgreSQL**
+- ☁️ Atualmente praticando **Terraform (IaC) AWS, Kubernetes,CI/CD (GitHub Actions)**
+- 📍 São Paulo, Brasil (disponível para trabalho **remoto**)
 
 ---
 
-## 🛠️ Linguagens & Tecnologias
+### 🚀 Stack Principal & Ferramentas
 
-### Linguagens
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,go,cs,net,elixir" alt="Linguagens" />
-</p>
-
-### Backend Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,sequelize,js,ts,nestjs,php,laravel,jest" alt="Backend" />
-</p>
-
-### Frontend Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vuejs,tailwind,css,html" alt="Frontend" />
-</p>
-
-### Banco de Dados, Cache, Broker
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgresql,mongodb,redis,rabbitmq,supabase" alt="Databases" />
-</p>
-
-### DevOps & Cloud
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,aws,gcp,github,gitlab,bitbucket,nginx,linux,jenkins" alt="DevOps" />
-</p>
-
-### Ferramentas
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,vscode,postman" alt="Tools" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="120"><b>Backend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+      <img src="https://img.shields.io/badge/Java%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Dados & Cache</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+      <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Cloud & DevOps</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
+      <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+      <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📌 Tags em destaque
+### 📌 Projetos em Destaque
 
-![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6B6B?style=flat-square)
-![Microsserviços](https://img.shields.io/badge/Microsserviços-4ECDC4?style=flat-square)
-![Serverless](https://img.shields.io/badge/Serverless-95E1D3?style=flat-square)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-FFE66D?style=flat-square)
-![IA Generativa](https://img.shields.io/badge/IA%20Generativa-AA96DA?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+> *Dica: substitua `URL_DO_REPOSITORIO` pelos links reais dos seus repositórios e fixe-os (Pin) no topo do seu perfil.*
+
+- **[Go REST API + AWS CI/CD](URL_DO_REPOSITORIO)** — API REST construída em Go (Gin, GORM, JWT, PostgreSQL) containerizada com Docker Compose e pipeline automatizado via GitHub Actions para AWS.
+- **[AWS Terraform IaC](URL_DO_REPOSITORIO)** — Infraestrutura como Código na AWS utilizando módulos reutilizáveis e *remote state* no S3.
+- **[Mini UptimeRobot](URL_DO_REPOSITORIO)** — Aplicação de monitoramento de disponibilidade em Node.js com publicação de imagem no Docker Hub e deploy contínuo via SSH em VPS Linux.
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=WictorHiago&hide=contribs,prs)
+### 📊 Linguagens & Atividade
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=WictorHiago&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://github-profile-trophy.vercel.app?username=WictorHiago&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WictorHiago&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" height="150" />
 </div>
 
----
-
-## 🤝 Conecte-se comigo
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/dev-wictor-hiago/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="32" width="32" />
-  </a>
-  &nbsp;
-  <a href="mailto:wictor.backup@gmail.com">
-    <img src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="Gmail" height="32" width="32" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:339933,100:ED8B00&height=80&section=footer" alt="footer" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:101B2D&height=80§ion=footer" width="100%" alt="Footer" />
