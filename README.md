@@ -72,11 +72,9 @@ Desenvolvedor **Full Stack & Backend** com **4 anos de experiência** na constru
 
 ### 📌 Projetos em Destaque
 
-> *Dica: substitua `URL_DO_REPOSITORIO` pelos links reais dos seus repositórios e fixe-os (Pin) no topo do seu perfil.*
-
-- **[Go REST API + AWS CI/CD](URL_DO_REPOSITORIO)** — API REST construída em Go (Gin, GORM, JWT, PostgreSQL) containerizada com Docker Compose e pipeline automatizado via GitHub Actions para AWS.
-- **[AWS Terraform IaC](URL_DO_REPOSITORIO)** — Infraestrutura como Código na AWS utilizando módulos reutilizáveis e *remote state* no S3.
-- **[Mini UptimeRobot](URL_DO_REPOSITORIO)** — Aplicação de monitoramento de disponibilidade em Node.js com publicação de imagem no Docker Hub e deploy contínuo via SSH em VPS Linux.
+- **[Cloud & DevOps](https://github.com/WictorHiago/projeto-cloud-devops)** — API REST construida em Node.js (Typescript, , JWT, PostgreSQL) evoluida para usar RDS, com Terraform, pipeline CI/CD, Github actions, EKS.
+- **[AWS Terraform IaC](https://github.com/WictorHiago/projeto-terraform)** — Infraestrutura como Código na AWS utilizando módulos reutilizáveis e *remote state* no S3.
+- **[Mini UptimeRobot](https://github.com/WictorHiago/projeto-devops-github-actions)** — Aplicação de monitoramento de disponibilidade em Node.js com publicação de imagem no Docker Hub e deploy contínuo via SSH em VPS Linux.
 
 ---
 
